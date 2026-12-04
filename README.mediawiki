@@ -1434,13 +1434,13 @@ users (see also: [https://en.bitcoin.it/wiki/Economic_majority economic majority
 | Salvatore Ingala
 | Specification
 | Complete
-|-
+|- style="background-color: #cfffcf"
 | [[bip-0389.mediawiki|389]]
 | Applications
 | Multipath Descriptor Key Expressions
 | Ava Chow
 | Specification
-| Draft
+| Deployed
 |-
 | [[bip-0390.mediawiki|390]]
 | Applications
@@ -1469,13 +1469,13 @@ users (see also: [https://en.bitcoin.it/wiki/Economic_majority economic majority
 | Craig Raw
 | Specification
 | Draft
-|-
+|- style="background-color: #cfffcf"
 | [[bip-0394.mediawiki|394]]
 | Applications
 | rawtr() Output Script Descriptors
 | jeanpablojp
 | Specification
-| Draft
+| Deployed
 |-
 | [[bip-0431.mediawiki|431]]
 | Applications
@@ -1483,13 +1483,13 @@ users (see also: [https://en.bitcoin.it/wiki/Economic_majority economic majority
 | Gloria Zhao
 | Informational
 | Draft
-|-
+|- style="background-color: #cfffcf"
 | [[bip-0433.mediawiki|433]]
 | Applications
 | Pay to Anchor (P2A)
 | Gregory Sanders
 | Informational
-| Draft
+| Deployed
 |- style="background-color: #ffffcf"
 | [[bip-0434.md|434]]
 | Peer Services
@@ -1581,13 +1581,13 @@ users (see also: [https://en.bitcoin.it/wiki/Economic_majority economic majority
 | Fabian Jahr
 | Specification
 | Draft
-|-
+|- style="background-color: #ffffcf"
 | [[bip-0461.md|461]]
 | Applications
 | Deterministic ECDSA Signatures
 | Liam Gilligan
 | Specification
-| Draft
+| Complete
 |}
 
 <!-- IMPORTANT!  See the instructions at the top of this page, do NOT JUST add BIPs here! -->
