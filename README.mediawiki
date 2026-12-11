@@ -6,11 +6,9 @@ In August 2026, Bitcoin Core interests took over the former BIP repository, ille
 
 Bitcoin Core has no authority over the BIP process, which remains independent of any particular Bitcoin implementation.
 
-The former Bitcoin development mailing list has also been subject to censorship. Contributors are encouraged to use the new [https://groups.google.com/g/bitcoin-devel Bitcoin Development mailing list] for development discussions, including BIP proposals. Its formal designation under BIP 3 has not yet been ratified.
-
 == BIP Submission and Index ==
 
-People wishing to submit a BIP should first describe their idea to the [https://groups.google.com/g/bitcoindev bitcoindev@googlegroups.com]
+People wishing to submit a BIP should first describe their idea to the [https://groups.google.com/g/bitcoin-devel bitcoin-devel@googlegroups.com]
 mailing list to gather feedback on viability and community interest before working on a
 formal description. Please open a pull request to this repository only when substantial progress on the draft has been
 made, preferably when the draft is nearing completion. Authors do <em>not</em> assign a number to their own proposal.
@@ -559,13 +557,13 @@ users (see also: [https://en.bitcoin.it/wiki/Economic_majority economic majority
 | Fabian Jahr
 | Specification
 | Deployed
-|-
+|- style="background-color: #ffffcf"
 | [[bip-0095.md|95]]
 | Applications
 | Testnet 5
 | Pol Espinasa, Fabian Jahr
 | Specification
-| Draft
+| Complete
 |-
 | [[bip-0098.mediawiki|98]]
 | Consensus (soft fork)
@@ -1126,13 +1124,13 @@ users (see also: [https://en.bitcoin.it/wiki/Economic_majority economic majority
 | Dhruv Mehta, Tim Ruffing, Jonas Schnelli, Pieter Wuille
 | Specification
 | Deployed
-|- style="background-color: #ffffcf"
+|- style="background-color: #cfffcf"
 | [[bip-0325.mediawiki|325]]
 | Applications
 | Signet
 | Karl-Johan Alm, Anthony Towns
 | Specification
-| Complete
+| Deployed
 |-
 | [[bip-0326.mediawiki|326]]
 | Applications
@@ -1180,6 +1178,13 @@ users (see also: [https://en.bitcoin.it/wiki/Economic_majority economic majority
 | Peer Services
 | Stale Tip Relay
 | Anthony Towns, w0xlt, Ram
+| Specification
+| Draft
+|-
+| [[bip-0333.md|333]]
+| Peer Services
+| BIP324 One-Byte Message Type ID Alias Assignment
+| Anthony Towns
 | Specification
 | Draft
 |-
@@ -1357,13 +1362,13 @@ users (see also: [https://en.bitcoin.it/wiki/Economic_majority economic majority
 | nymius
 | Specification
 | Draft
-|-
+|- style="background-color: #cfffcf"
 | [[bip-0379.md|379]]
 | Applications
 | Miniscript
 | Pieter Wuille, Andrew Poelstra, Sanket Kanjalkar, Antoine Poinsot, Ava Chow
 | Specification
-| Draft
+| Deployed
 |- style="background-color: #cfffcf"
 | [[bip-0380.mediawiki|380]]
 | Applications
@@ -1427,13 +1432,13 @@ users (see also: [https://en.bitcoin.it/wiki/Economic_majority economic majority
 | Salvatore Ingala
 | Specification
 | Complete
-|-
+|- style="background-color: #cfffcf"
 | [[bip-0389.mediawiki|389]]
 | Applications
 | Multipath Descriptor Key Expressions
 | Ava Chow
 | Specification
-| Draft
+| Deployed
 |-
 | [[bip-0390.mediawiki|390]]
 | Applications
@@ -1462,13 +1467,13 @@ users (see also: [https://en.bitcoin.it/wiki/Economic_majority economic majority
 | Craig Raw
 | Specification
 | Draft
-|-
+|- style="background-color: #cfffcf"
 | [[bip-0394.mediawiki|394]]
 | Applications
 | rawtr() Output Script Descriptors
 | jeanpablojp
 | Specification
-| Draft
+| Deployed
 |-
 | [[bip-0431.mediawiki|431]]
 | Applications
@@ -1476,13 +1481,13 @@ users (see also: [https://en.bitcoin.it/wiki/Economic_majority economic majority
 | Gloria Zhao
 | Informational
 | Draft
-|-
+|- style="background-color: #cfffcf"
 | [[bip-0433.mediawiki|433]]
 | Applications
 | Pay to Anchor (P2A)
 | Gregory Sanders
 | Informational
-| Draft
+| Deployed
 |- style="background-color: #ffffcf"
 | [[bip-0434.md|434]]
 | Peer Services
@@ -1516,6 +1521,13 @@ users (see also: [https://en.bitcoin.it/wiki/Economic_majority economic majority
 | Consensus (soft fork)
 | OP_CHECKCONTRACTVERIFY
 | Salvatore Ingala
+| Specification
+| Draft
+|-
+| [[bip-0445.md|445]]
+|
+| FROST Signing Protocol for BIP340 Signatures
+| Sivaram Dhakshinamoorthy
 | Specification
 | Draft
 |-
@@ -1574,13 +1586,13 @@ users (see also: [https://en.bitcoin.it/wiki/Economic_majority economic majority
 | Fabian Jahr
 | Specification
 | Draft
-|-
+|- style="background-color: #ffffcf"
 | [[bip-0461.md|461]]
 | Applications
 | Deterministic ECDSA Signatures
 | Liam Gilligan
 | Specification
-| Draft
+| Complete
 |-
 | [[bip-0800.mediawiki|800]]
 | Consensus (hard fork)
