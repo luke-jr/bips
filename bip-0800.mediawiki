@@ -1,11 +1,11 @@
 <pre>
-  BIP: ?
+  BIP: 800
   Layer: Consensus (hard fork)
   Title: BLAKE2b Proof of Work (Consensus layer)
   Authors: Luke Dashjr <luke+bip@dashjr.org>
   Status: Draft
   Type: Specification
-  Assigned: ?
+  Assigned: 2026-12-11
   License: BSD-2-Clause
   Discussion: 2026-11-13: https://groups.google.com/g/bitcoin-devel/c/cArFwXT4m2Q
 </pre>

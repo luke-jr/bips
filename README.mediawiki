@@ -1581,6 +1581,13 @@ users (see also: [https://en.bitcoin.it/wiki/Economic_majority economic majority
 | Liam Gilligan
 | Specification
 | Draft
+|-
+| [[bip-0800.mediawiki|800]]
+| Consensus (hard fork)
+| BLAKE2b Proof of Work (Consensus layer)
+| Luke Dashjr
+| Specification
+| Draft
 |}
 
 <!-- IMPORTANT!  See the instructions at the top of this page, do NOT JUST add BIPs here! -->
