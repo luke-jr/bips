@@ -8,12 +8,12 @@
   Assigned: ?
   License: BSD-2-Clause
   Discussion: 2026-11-17: https://groups.google.com/g/bitcoin-devel/c/sb8dMKMQFVI
-  Requires: FIXME-BLAKE2B
+  Requires: 800
 </pre>
 
 == Abstract ==
 
-This document specifies getblocktemplate changes for the [[bip-blake2b-pow.mediawiki|BLAKE2b upgrade]].
+This document specifies getblocktemplate changes for the [[bip-0800.mediawiki|BLAKE2b upgrade]].
 
 == Copyright ==
 
