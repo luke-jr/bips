@@ -8,12 +8,12 @@
   Assigned: ?
   License: BSD-2-Clause
   Discussion: 2026-11-17: https://groups.google.com/g/bitcoin-devel/c/MPXLffUz2Fw
-  Requires: FIXME-BLAKE2B
+  Requires: 800
 </pre>
 
 == Abstract ==
 
-This document specifies peer-to-peer protocol changes for the [[bip-blake2b-pow.mediawiki|BLAKE2b upgrade]].
+This document specifies peer-to-peer protocol changes for the [[bip-0800.mediawiki|BLAKE2b upgrade]].
 It defines the serialized version 2 block header and <code>NODE_BLAKE2B</code>, a service bit for software supporting that serialization.
 
 == Copyright ==
@@ -224,7 +224,7 @@ Peers that understand only the historical 80-byte header cannot parse the versio
 
 == Test vectors ==
 
-The first [[bip-blake2b-pow.mediawiki#Test_vectors|test vector of BIP FIXME-BLAKE2B]] serializes as follows:
+The first [[bip-0800.mediawiki#Test_vectors|test vector of BIP 800]] serializes as follows:
 
 {| class="wikitable"
 ! Byte offset
