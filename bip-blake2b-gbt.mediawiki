@@ -8,7 +8,7 @@
   Assigned: ?
   License: BSD-2-Clause
   Discussion: 2026-11-17: https://groups.google.com/g/bitcoin-devel/c/sb8dMKMQFVI
-  Requires: 800
+  Requires: 800, 801
 </pre>
 
 == Abstract ==
@@ -65,7 +65,7 @@ Clients MUST NOT apply that adjustment again.
 
 The client selects the nonce, extranonce, hashing-hardware profile, time offset and its enable bit, merge-mining right-hand side, XOR key and XOR-mask clear-bit count under the BLAKE2b proof-of-work rules.
 
-Where BIP 23 submission abbreviations and merkle-only shares refer to the 80-byte block header, a block using the version 2 header uses the complete version 2 header instead.
+Where BIP 23 submission abbreviations and merkle-only shares refer to the 80-byte block header, a block using the version 2 header uses the complete version 2 header (as serialized by [[bip-0801.mediawiki|BIP 801]]) instead.
 
 === Deprecated fields ===
 
