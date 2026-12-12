@@ -1,11 +1,11 @@
 <pre>
-  BIP: ?
+  BIP: 801
   Layer: Peer Services
   Title: BLAKE2b Proof of Work (Peer Services)
   Authors: Luke Dashjr <luke+bip@dashjr.org>
   Status: Draft
   Type: Specification
-  Assigned: ?
+  Assigned: 2026-12-11
   License: BSD-2-Clause
   Discussion: 2026-11-17: https://groups.google.com/g/bitcoin-devel/c/MPXLffUz2Fw
   Requires: 800
