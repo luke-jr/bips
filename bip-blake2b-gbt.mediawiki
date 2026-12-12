@@ -106,7 +106,6 @@ Modern hardware searches 2<sup>32</sup> nonces in a fraction of a second, so it 
 The 96-bit nonce, however, is large enough that dividing it would make sense:
 even if a server fixed its first 32 bits, 2<sup>64</sup> nonces would remain, enough for about 307 Ph/s for a full minute.
 It is nonetheless not divided, because the nonce belongs to the mining hardware, which divides it internally among its chips and cores, and a server constraining it would work against that division.
-A server may instead divide the 128-bit extranonce in the version 2 header among clients, as specified in the [[bip-blake2b-gbt-pooled.mediawiki|BLAKE2b pooled-mining BIP]].
 The full range remains permitted so that existing servers, which always report it, need not change.
 
 '''Why deprecate nonces?'''
@@ -114,7 +113,6 @@ The full range remains permitted so that existing servers, which always report i
 The <code>nonces</code> key requests a nonce range of a given size, which only <code>noncerange</code> could provide.
 The whole 96-bit nonce of the version 2 header is always available to the client, so only counts above 2<sup>96</sup> would remain meaningful.
 Although JSON places no limit on the size of a Number, many JSON implementations cannot represent integers that large exactly, and some cannot parse JSON containing them at all.
-The [[bip-blake2b-gbt-pooled.mediawiki|BLAKE2b pooled-mining BIP]] instead divides the 128-bit extranonce, with a new request key giving the number of extranonce bytes the client needs.
 
 == Backward compatibility ==
 
