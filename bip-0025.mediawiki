@@ -1,11 +1,11 @@
 <pre>
-  BIP: ?
+  BIP: 25
   Layer: API/RPC
   Title: getblocktemplate Updates for BLAKE2b Proof of Work
   Authors: Luke Dashjr <luke+bip@dashjr.org>
   Status: Draft
   Type: Specification
-  Assigned: ?
+  Assigned: 2026-12-12
   License: BSD-2-Clause
   Discussion: 2026-11-17: https://groups.google.com/g/bitcoin-devel/c/sb8dMKMQFVI
   Requires: 800, 801

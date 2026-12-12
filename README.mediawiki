@@ -167,6 +167,13 @@ users (see also: [https://en.bitcoin.it/wiki/Economic_majority economic majority
 | Luke Dashjr
 | Specification
 | Deployed
+|-
+| [[bip-0025.mediawiki|25]]
+| API/RPC
+| getblocktemplate Updates for BLAKE2b Proof of Work
+| Luke Dashjr
+| Specification
+| Draft
 |- style="background-color: #cfffcf"
 | [[bip-0030.mediawiki|30]]
 | Consensus (soft fork)
